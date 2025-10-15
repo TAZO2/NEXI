@@ -1,0 +1,204 @@
+.groups-page {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.create-group-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.create-group-form input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.create-group-form button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.create-group-form button:hover {
+  background: #1e40af;
+}
+
+.groups-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.group-item {
+  display: flex;
+  align-items: center;
+  background: #f9fafb;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  justify-content: space-between;
+  position: relative;
+}
+
+.group-item img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 12px;
+  object-fit: cover;
+}
+
+.group-info {
+  flex: 1;
+  cursor: pointer;
+}
+
+.group-info h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.group-info p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.group-menu {
+  position: relative;
+}
+
+.group-menu button {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.menu-dropdown {
+  position: absolute;
+  top: 28px;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  min-width: 150px;
+  z-index: 10;
+}
+
+.menu-dropdown button {
+  padding: 10px;
+  text-align: left;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.menu-dropdown button:hover {
+  background: #f1f5f9;
+}
+
+/* 🔹 Modal styling */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 20;
+}
+
+.modal {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.modal h3 {
+  margin-bottom: 16px;
+}
+
+.member-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.member-item button {
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 10px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.member-item button:hover {
+  background: #b91c1c;
+}
+
+.modal button {
+  margin-top: 12px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+}
+
+.modal button:hover {
+  background: #1e40af;
+}
+.member-item {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* المسافة بين الصورة والاسم */
+  margin-bottom: 10px;
+}
+
+.member-item img {
+  width: 40px;      /* حجم الصورة */
+  height: 40px;     /* نفس الطول والعرض */
+  object-fit: cover; /* تغطي الصورة كامل الإطار بدون تشويه */
+  border-radius: 50%; /* تبقى دائرية */
+  border: 1px solid #ccc; /* optional: إطار خفيف */
+}
+
+.member-item span {
+  font-weight: 500;
+}
+
+.member-item button {
+  margin-left: auto; /* يخلي الزرار على أقصى اليمين */
+  padding: 4px 8px;
+  background-color: #ff4d4f;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.member-item button:hover {
+  background-color: #ff7875;
+}

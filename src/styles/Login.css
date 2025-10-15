@@ -1,0 +1,182 @@
+/* عام */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f8f9fc;
+}
+
+/* الحاوية الرئيسية */
+.auth-container {
+  display: flex;
+  height: 100vh;
+}
+
+/* الجزء الشمال (الفورم) */
+.auth-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px;
+  background: #fff;
+}
+.auth-box h1 {
+  font-size: 32px;
+  font-weight: 600;
+  /* margin-bottom: 60px; */
+  color: #4369bb;
+  margin-left: 200px;
+}
+
+.auth-box h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.auth-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* حقول الإدخال */
+.auth-box input {
+  padding: 14px 16px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.auth-box input:focus {
+  border-color: #0066ff;
+}
+
+/* الزر الأساسي */
+.auth-box button[type="submit"] {
+  padding: 14px;
+  background: #0066ff;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-box button[type="submit"]:hover {
+  background: #0052cc;
+}
+
+/* الأزرار اللينكات */
+.link-btn {
+  background: none;
+  border: none;
+  color: #0066ff;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.link-btn:hover {
+  text-decoration: underline;
+}
+/* أنماط إضافية لتحميل الملفات */
+.file-upload-container {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.file-upload-label {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 15px;
+  background-color: #f0f0f0;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.file-upload-label:hover {
+  background-color: #e0e0e0;
+}
+
+.file-upload-label .icon {
+  margin-right: 8px;
+}
+
+.image-preview {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.image-preview img {
+  max-width: 100px;
+  max-height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ddd;
+}
+
+button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.social-login {
+  margin: 20px 0;
+  display: flex;
+  gap: 12px;
+}
+
+.social-login button {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px; 
+  padding: 10px 16px;
+  height: 45px; 
+  border: 1px solid #ddd;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  background: white;
+  transition: 0.3s;
+}
+
+.social-login button:hover {
+  background: #f5f5f5;
+}
+
+
+.icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0; 
+}
+
+
+.social-login button:hover {
+  background: #f2f2f2;
+}
+
+/* جزء اليمين */
+.auth-container::after {
+  content: "";
+  flex: 1;
+  background: linear-gradient(135deg, #d9eaff, #f3f9ff);
+  background-image: url("../../public/2.png.png"); 
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 550px;
+}
